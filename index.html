@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS-Crash-Course</title>
+    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Currency Converter</h2>
+        <form>
+            <div class="amount">
+
+                <p>Amount:</p>
+                <input type="number" value="100" id="amount" name="amount" required>
+            </div>
+            <div class="dropDown">
+                <div class="from">
+                    <p>From</p>
+                    <div class="select-container">
+                        <img src="https://flagsapi.com/US/flat/64.png" alt="Flag">
+                        <select id="fromCurrency" name="fromCurrency" required>
+    
+                        </select>
+                    </div>
+
+                </div>
+          <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
+
+
+                <div class="to">
+                    <p>To</p>
+                    <div class="select-container">
+                        <img src="https://flagsapi.com/IN/flat/64.png" alt="Flag">
+                        <select id="toCurrency" name="toCurrency" required>
+                            
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="msg">
+               
+            </div>
+            <button>Get Exchange Rate</button>
+        </form>
+    </div>
+     <script src="code.js"></script>
+    <script src="Console.log.js"></script>
+   
+</body>
+
+</html>
